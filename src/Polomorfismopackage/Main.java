@@ -32,16 +32,16 @@ public class Main {
 		do {
 			
 			System.out.println("\n========== MENU ==========");
-            System.out.println("1.  Docente y Estudiante");
-            System.out.println("2.  Cuentas Bancarias");
-            System.out.println("3.  Fecha de Vencimiento");
-            System.out.println("4.  Bus");
-            System.out.println("5.  Gerente");
-            System.out.println("6.  Perro");
+            System.out.println("1.  Perro");
+            System.out.println("2.  Figura");
+            System.out.println("3.  Empleado");
+            System.out.println("4.  Cuentas");
+            System.out.println("5.  Trasporte");
+            System.out.println("6.  Estudiante");
             System.out.println("7.  Moto");
-            System.out.println("8.  Figuras Geometricas");
-            System.out.println("9.  Libro Digital");
-            System.out.println("10. Factura");
+            System.out.println("8.  Producto Digital");
+            System.out.println("9.  Instrumento");
+            System.out.println("10. Trabajo por Hora");
             System.out.println("0.  Salir");
             System.out.println("==========================");
             System.out.print("Seleccione una opcion: ");
